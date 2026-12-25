@@ -1,0 +1,13 @@
+'use client';
+
+import { ReactNode } from 'react';
+import { AppShell } from '@/components/app-shell';
+import { ProtectedRoute } from '@/components/protected-route';
+
+export default function AuthenticatedLayout({ children }: { children: ReactNode }) {
+  return (
+    <ProtectedRoute>
+      <AppShell>{children}</AppShell>
+    </ProtectedRoute>
+  );
+}
