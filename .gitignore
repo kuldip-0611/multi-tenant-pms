@@ -6,5 +6,4 @@ dist
 *.log
 .DS_Store
 coverage
-demo/node_modules
-demo/raw
+demo/
